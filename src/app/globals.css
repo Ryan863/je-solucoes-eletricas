@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --bg-void: #0B1017;
+  --bg-graphite: #131A24;
+  --bg-mineral: #FFFFFF;
+  --bg-slate-light: #F4F6F9;
+  --accent-amber: #F5A623;
+  --accent-amber-hover: #DC8F12;
+  --text-light: #FFFFFF;
+  --text-dark: #0B1017;
+}
+
+@theme inline {
+  --color-void: var(--bg-void);
+  --color-graphite: var(--bg-graphite);
+  --color-mineral: var(--bg-mineral);
+  --color-slate-light: var(--bg-slate-light);
+  --color-amber-energy: var(--accent-amber);
+  --color-amber-energy-hover: var(--accent-amber-hover);
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-void);
+  color: var(--text-light);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-amber);
+  outline-offset: 3px;
+}
+
+.film-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
